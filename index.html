@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Amor - Contador en Tiempo Real</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #ffeef3, #ffe8e8, #fff0f0);
+            min-height: 100vh;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .floating-hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            color: #ff69b4;
+            font-size: 20px;
+            opacity: 0.3;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5em;
+            color: #d63384;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .message {
+            font-size: 1.2em;
+            color: #6c757d;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .heart-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 30px 0;
+        }
+
+        .big-heart {
+            font-size: 180px;
+            color: #ff69b4;
+            animation: heartbeat 2s ease-in-out infinite;
+            text-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+            position: relative;
+        }
+
+        .sparkles {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+
+        .sparkle {
+            position: absolute;
+            font-size: 20px;
+            color: #ff1493;
+            opacity: 0;
+            animation: sparkle 3s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0.5) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1) rotate(180deg); }
+        }
+
+        .counter-section {
+            text-align: center;
+            margin-top: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #fff0f5, #ffe4e6);
+            border-radius: 15px;
+            border: 2px solid #ffb3c1;
+        }
+
+        .counter-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8em;
+            color: #d63384;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .counter {
+            font-size: 1.5em;
+            color: #495057;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .counter-number {
+            color: #e91e63;
+            font-weight: 700;
+            font-size: 1 em;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 30px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5em;
+            color: #d63384;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="floating-hearts">
+            <div class="heart" style="top: 10%; left: 10%;">💕</div>
+            <div class="heart" style="top: 20%; left: 80%;">💖</div>
+            <div class="heart" style="top: 60%; left: 5%;">💗</div>
+            <div class="heart" style="top: 70%; left: 85%;">💝</div>
+            <div class="heart" style="top: 30%; left: 90%;">💘</div>
+        </div>
+        
+        <div class="content">
+            <h1 class="title">Para el amor de mi vida:</h1>
+            
+            <div class="message">
+                ¡Feliz cumpleaños, mi amor! 🎂<br>
+Hoy celebro tu vida con el alma llena, porque desde el 05/05/2025 mi mundo cambió para siempre.<br>
+Gracias por existir, por amarme, y por escribir conmigo esta historia tan nuestra.<br>
+Nunca olvides que te amo con todo lo que soy 🤍✨.<br>
+            </div>
+            
+            <div class="heart-visual">
+                <div class="big-heart">💖
+                    <div class="sparkles">
+                        <div class="sparkle" style="top: 10%; left: 20%;">✨</div>
+                        <div class="sparkle" style="top: 20%; left: 80%;">⭐</div>
+                        <div class="sparkle" style="top: 70%; left: 10%;">💫</div>
+                        <div class="sparkle" style="top: 80%; left: 85%;">✨</div>
+                        <div class="sparkle" style="top: 30%; left: 90%;">⭐</div>
+                        <div class="sparkle" style="top: 60%; left: 75%;">💫</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="counter-section">
+                <div class="counter-text">Mi amor por ti comenzó hace...</div>
+                <div class="counter">
+                    <span class="counter-number" id="days">0</span> días 
+                    <span class="counter-number" id="hours">0</span> horas 
+                    <span class="counter-number" id="minutes">0</span> minutos 
+                    <span class="counter-number" id="seconds">0</span> segundos
+                </div>
+            </div>
+            
+            <div class="signature">— Tu amor ❤️</div>
+        </div>
+    </div>
+
+    <script>
+        // CONFIGURACIÓN DE LA FECHA DE INICIO
+// Cambia esta fecha por la fecha real en que comenzaron su relación
+let startDate = new Date();
+
+// Ejemplo: 15 de febrero de 2024 a las 7:30 PM
+// startDate.setFullYear(2024, 1, 15); // Año, mes (0-11), día
+// startDate.setHours(19, 30, 0, 0); // Hora, minuto, segundo, milisegundo
+
+// Fecha actual por defecto (cambiar por tu fecha real)
+startDate.setFullYear(2025, 4, 5); // 1 de enero de 2023
+startDate.setHours(-5, 0, 0); // 5:00 PM
+
+function updateCounter() {
+    const now = new Date();
+    const diff = now - startDate;
+    
+    if (diff < 0) {
+        document.getElementById('days').textContent = '0';
+        document.getElementById('hours').textContent = '0';
+        document.getElementById('minutes').textContent = '0';
+        document.getElementById('seconds').textContent = '0';
+        return;
+    }
+    
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+    
+    document.getElementById('days').textContent = days.toString().padStart(0, '0');
+    document.getElementById('hours').textContent = hours.toString().padStart(0, '0');
+    document.getElementById('minutes').textContent = minutes.toString().padStart(0, '0');
+    document.getElementById('seconds').textContent = seconds.toString().padStart(0, '0');
+}
+
+// Inicializar contador
+updateCounter();
+
+// Actualizar cada segundo
+setInterval(updateCounter, 1000);
+    </script>
+</body>
+</html>
